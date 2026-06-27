@@ -8,7 +8,7 @@ Our mission is simple:
 
 > **See it. Check it. Trust it.**
 
----
+----
 
 ## What Fraudly does
 
